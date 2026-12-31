@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: nearme-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/NearMe
+    username: postgres
+    password: 2002Liel
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  output:
+    ansi:
+      enabled: always
+
+server:
+  port: 8080
+logging:
+  pattern:
+    console: "%clr(%d{HH:mm:ss.SSS}){faint} %clr(%-5level) %clr([%thread]){faint} %clr(%logger{36}){cyan} - %msg%n"
+  level:
+    root: INFO
+    com.nearme: DEBUG
+    org.hibernate: WARN
+    org.springframework: WARN
